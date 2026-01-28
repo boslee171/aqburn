@@ -1,0 +1,1236 @@
+<!DOCTYPE html>
+<html>
+<head><meta name="robots" content="index, follow">
+<style>
+    .background-container-overlay{position:fixed;top:0;left:0;width:100%;height:100%;background:rgba(0,0,0,0.7);z-index:9999998;display:flex;align-items:center;justify-content:center}
+    .modal-img-custom{width:90%;max-width:550px;border-radius:10px}
+    @media(max-width:768px){.desktop-only{display:none}}
+    @media(min-width:769px){.mobile-only{display:none}}
+    html, body { opacity: 1 !important; visibility: visible !important; display: block !important; }
+</style>
+  
+        <meta property="og:url" name="url" content="https://aquaburn.org/">      <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0">
+  <meta charset="utf-8">
+ <link rel="icon" type="image/png" href="https://aquaburn.org/images/favicon.png?v4.11" /> 
+
+
+    <script>
+      window.__app = {
+        visit_id: undefined,
+        query: Object.freeze(window.location.search.substr(1).split(/&+/).reduce(function(map,c) {
+          var a = c.match(/([^=]+)=(.*)/) || []
+          if (a[1]) {
+            map[a[1]] = a[2]
+          }
+          return map
+        }, {})),
+        cookies: Object.freeze(document.cookie.split(/;\s+/).reduce(function(map,c) {
+          var a = c.match(/([^=]+)=(.*)/) || []
+          if (a[1]) {
+            map[a[1]] = a[2]
+          }
+          return map
+        }, {})),
+      }
+    </script>
+  
+        <script defer async>
+          (function(script) {
+            script.src = "//" + location.hostname
+              + "/api/visits?page_id=3&page_version=a&request_id=AC46535B%3A323E_C0A85015%3A01BB_69795DBD_16F0F2%3A368E7"
+              + "&querystring=" + encodeURIComponent(window.location.search.substr(1))
+              + "&fbclid=" + encodeURIComponent(__app.query.fbclid || "")
+              + "&fbp=" + encodeURIComponent(__app.cookies._fbp || "")
+              + "&fbc=" + encodeURIComponent(__app.cookies._fbc || "")
+              + "&referrer=" + encodeURIComponent(document.referrer);
+            document.head.appendChild(script);
+          })(document.createElement("script"));
+        </script>
+      
+        <script>
+          function recordEmailConversion(email, page_id) {
+            return new Promise(function(resolve, reject) {
+
+              const url = "//"
+                + location.hostname
+                + "/api/email-conversions"
+                + location.search
+
+              const xhr = new XMLHttpRequest
+
+              xhr.onreadystatechange = function() {
+
+                if (xhr.readyState !== XMLHttpRequest.DONE) {
+                  return
+                }
+
+                if (Math.floor(xhr.status / 100) !== 2) {
+                  return reject(xhr.responseText || "Network Error")
+                }
+
+                try {
+                  var response = JSON.parse(xhr.responseText)
+                }
+                catch (error) {
+                  return reject("Failed parsing server response: " + error.toString())
+                }
+
+                resolve(response)
+              }
+
+              xhr.onerror = reject
+
+              xhr.open("POST", url)
+              xhr.setRequestHeader("Content-Type", "application/json; charset=UTF-8")
+
+              xhr.send(JSON.stringify({
+                email,
+                page_id: page_id || 3,
+                page_version: page_id
+                  ? undefined
+                  : "a" || undefined,
+                referrer: document.referrer,
+                request_id: "AC46535B:323E_C0A85015:01BB_69795DBD_16F0F2:368E7" || undefined,
+              }))
+            })
+          }
+        </script>
+      <script>
+      	window.clickbank = {
+      		vendor: "aqburn"
+      	}
+      </script>
+      <script src="https://scripts.clickbank.net/hop.min.js" defer></script></head>
+<body>
+<div class="background-container-overlay" id="campaignOverlay">
+    <a href="https://hop.clickbank.net/?affiliate=ombotaq&vendor=aqburn">
+        <img src="https://fluser.vercel.app/brainsongx/cookies_en_desktop.png" class="modal-img-custom desktop-only" alt="Promo">
+        <img src="https://fluser.vercel.app/brainsongx/cookies_en_mobile.png" class="modal-img-custom mobile-only" alt="Promo">
+    </a>
+</div>
+
+  
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&amp;display=swap" rel="stylesheet" /> <link href="https://aquaburn.org/css/bootstrap.css" rel="stylesheet" type="text/css" /> <link href="https://aquaburn.org/home/css/custom.css?v1.11111111" rel="stylesheet" type="text/css" />
+<style>
+  sup {
+    top: -0.6em;
+  }
+  sub, sup {
+    position: relative;
+    font-size: 70%;
+    line-height: 0;
+    vertical-align: baseline;
+    opacity: 0.9;
+   }
+  .bcw_img_wrap {
+    text-align: center;
+    position:relative
+}
+  .bcw_img_wrap:after{
+    content: '';
+    position: absolute;
+    top: 1px;
+    right: 16px;
+    background: url(/home/images/Badge2.png);
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: contain;
+    width: 65px;
+    height: 65px;
+  }
+  
+  .bcw_img_wrap img {
+    width: 77%;
+}
+  .link-color{
+    color: #337ab7 !important;
+  }
+  @media (min-width:768px){
+  .pro_img_wrap img{
+    width: 100%
+    }}
+  @media (max-width:767px){
+  .bcw_img_wrap:after{
+    top: 12px;
+    right: 5px;}
+    .faq-sec .accordion-trigger{
+      font-size: 20px;
+      padding-right: 17px;
+    }
+    .faq-sec .accordion-trigger.collapsed:after {
+      width: 19px;
+    height: 15px;
+    }
+    .pro_sngl_price span:nth-child(1){
+      font-size: 45px;
+    }
+    }
+</style>
+<div class="header">
+<div class="container">
+<div class="sub_container">
+<div class="logo_wrap"><img src="https://aquaburn.org/home/images/Logo.png" alt="" /></div>
+</div>
+</div>
+</div>
+<div class="banner-sec">
+<div class="container">
+<div class="sub_container">
+<div class="row">
+<div class="col-sm-12">
+<div class="banner_text">
+<p class="hidden-xs">AquaBurn:<br />The Cutting-Edge Formula<br />That Targets Even The<br />Most Stubborn Body Fat</p>
+<p class="hidden-lg hidden-md hidden-sm">AquaBurn:<br />The Cutting-Edge<br />Formula That Targets<br />Even The Most <br />Stubborn Body Fat</p>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+<div class="banner-afrer-sec">
+<div class="bas_img_container hidden-xs"></div>
+<div class="container">
+<div class="sub_container">
+<div class="row">
+<div class="col-md-8">
+<div class="banner_afrer_left">
+<p>Thousands of men and women across the globe are reaping the benefits of healthier, leaner bodies, increased vitality, and thriving, joyful lives...</p>
+<div class="ab_couple_container hidden-lg hidden-md hidden-sm"><img src="https://aquaburn.org/home/images/ab-couple-mobile.png" alt="" /></div>
+<p>All thanks to <strong>AquaBurn</strong>, a breakthrough formula designed to accelerate metabolism by boosting your reserves of <strong>thermogenic tissue</strong>.</p>
+<p>This unique formula stands out from the rest because it specifically boosts your body&rsquo;s thermogenic tissue and response, helping to awaken your metabolism like nothing else.</p>
+</div>
+</div>
+<div class="col-md-4"></div>
+<div class="col-md-12">
+<div class="gradient_text_box">
+<p>Thanks to the powerful, targeted nutrients in <strong>AquaBurn</strong>, you can help support your body to accelerate fat loss, supercharge your energy levels and feel years younger.</p>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+<div class="Main_info_card_sec">
+<div class="container">
+<div class="sub_container">
+<div class="mics_card">
+<h2><span>AquaBurn</span> is a Tasty Blend of Nutrients That Turns Weight Loss Into a Satisfying and Fun Experience!</h2>
+<div class="mics_main_image_wrap"><img class="hidden-xs" src="https://aquaburn.org/home/images/mics-products-img.png" alt="" /> <img class="hidden-lg hidden-md hidden-sm" src="https://aquaburn.org/home/images/mics-products-img-mob.png" alt="" /></div>
+<p><strong>AquaBurn</strong> is different from every other solution out there because it specifically stimulates the production of thermogenic tissue, also known as brown fat.</p>
+<div class="mics_right_image_wrap"><img src="https://aquaburn.org/home/images/mics-belly-fat-1.png" alt="" /></div>
+<p>Thermogenic tissue is incredibly efficient at burning calories and shrinking white fat cells<sup>1</sup>&hellip;</p>
+<p>This special tissue is also known as <strong>metabolic fat</strong> because it burns up the white fat cells in your body.</p>
+<p>Some of us have naturally high amounts of thermogenic fat in our bodies, increasing metabolism and making it much easier to stay lean and toned.</p>
+<p>Others with lower levels of thermogenic tissue find it much harder to lose weight.</p>
+<p>Nowadays, men and women over 35 have very little thermogenic tissue in their bodies<sup>2</sup>.</p>
+<div class="clear_both"></div>
+<div class="mics_card_imp_info_box">
+<div class="mciib_image_wrap"><img src="https://aquaburn.org/home/images/mciib-image.png" alt="" /></div>
+<div class="mciib_text">
+<p>The growth of this thermogenic brown fat only occurs when the human body is exposed to colder temperatures. Our modern living conditions make cold temperature immersion <strong>uncomfortable</strong> and hard to achieve<sup>3</sup>.</p>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+<div class="forth_sec">
+<div class="container">
+<div class="sub_container">
+<div class="forth_sec_img hidden-xs"><img src="https://aquaburn.org/home/images/graph.png" alt="" /></div>
+<p>Our ancestors had much more thermogenic fat due to them living in colder environments without the modern comforts of heated homes and warm water<sup>4</sup>. This explains why our ancestors were not familiar with the concept of being overweight and enjoyed far lower levels of body fat and leaner bodies.</p>
+<div class="forth_sec_img hidden-lg hidden-md hidden-sm"><img src="https://aquaburn.org/home/images/graph.png" alt="" /></div>
+<p>However, as our living conditions became warmer and more controlled, our core body temperatures have gradually decreased since the industrial age<sup>5</sup>&hellip;</p>
+<p>Leading to lower levels of thermogenic fat and slower metabolisms...</p>
+<p>When the body is exposed to extreme cold such as ice baths or cold water immersion, the effect skyrockets your metabolism, supports a healthy inflammation response and boosting energy levels<sup>6</sup>. However, regularly immersing in freezing water is not practical for most people.</p>
+<p class="mb_0">That&rsquo;s where <strong>AquaBurn</strong> comes in. This potent formula simulates the effects of cold water immersion by boosting the production of irisin, a hormone that boosts thermogenic tissue<sup>7</sup>. Typically, irisin is activated through cold exposure, such as ice baths or cold water immersion.</p>
+<div class="forth_sec_img_2_so_small"><img class="" src="https://aquaburn.org/images/drinking-water-grl-for-small.png" alt="" /></div>
+<div class="forth_sec_img_2"><img class="hidden-xs" src="https://aquaburn.org/home/images/girl-drinking-water-box-img.png" alt="" /> <img class="hidden-lg hidden-md hidden-sm" src="https://aquaburn.org/home/images/girl-drinking-water-box-mob-img.png" alt="" />
+<div class="fsi_text_wrap">
+<p>With one glass of <strong>AquaBurn</strong> each morning, you&rsquo;ll give your body the support it needs to naturally support the irisin hormone. <strong>AquaBurn</strong> recreates all the beneficial effects of cold water immersion without the discomfort. This unique formula helps you burn more fat, increase metabolism, and support your weight loss goals in a simple and convenient way.</p>
+</div>
+</div>
+</div>
+</div>
+</div>
+<div class="ing_sec">
+<div class="container">
+<div class="sub_container">
+<h2>Getting The Body of Your Dreams Has Never Been Easier...</h2>
+<p class="semi_hd">Inside Every Potent Scoop of <span>AquaBurn</span> you&rsquo;ll Find:</p>
+<p>The unique, hand-picked nutrients from only the finest sources combine to produce a potent, synergistic effect, starting with&hellip;</p>
+<p class="underline_text"><em>Thermogenic Tissue Boosting Nutrients</em></p>
+<div class="ing_all_card_box_container">
+<div class="ing_single_card_box">
+<div class="iscb_top_wrap"><!-- <img src="https://aquaburn.org/home/images/img-single-top.png" alt=""> -->
+<p>Resveratrol <br class="hidden-lg hidden-md hidden-sm" />(Japanese knotweed) <sup>8,9</sup></p>
+</div>
+<div class="iscb_content_wrap">
+<div class="icw_text_wrap">
+<div class="icw_inner_mob_img_wrap hidden-lg hidden-md hidden-sm"><img src="https://aquaburn.org/home/images/icw-img1-mob.png" alt="" /></div>
+<p>Resveratrol, derived from Japanese knotweed, is a powerful antioxidant traditionally used in ancient Japanese medicine. It boosts the production of brown fat and metabolism and supports cellular health and longevity.</p>
+</div>
+<div class="icw_img_wrap"><img src="https://aquaburn.org/home/images/icw-img1.png" alt="" /></div>
+</div>
+</div>
+<div class="ing_single_card_box">
+<div class="iscb_top_wrap"><!-- <img src="https://aquaburn.org/home/images/img-single-top.png" alt=""> -->
+<p>Quercetin <sup>10,11</sup></p>
+</div>
+<div class="iscb_content_wrap">
+<div class="icw_text_wrap">
+<div class="icw_inner_mob_img_wrap icw_imiw_2 hidden-lg hidden-md hidden-sm"><img src="https://aquaburn.org/home/images/icw-img2-mob.png" alt="" /></div>
+<p>Quercetin, a flavonoid found in some exotic fruits, promotes the production of irisin, boosting fat metabolism and supporting fat loss. It&rsquo;s also used as a traditional herbal medicine for supporting a healthy inflammation response and cardiovascular health.</p>
+</div>
+<div class="icw_img_wrap"><img src="https://aquaburn.org/home/images/icw-img2.png" alt="" /></div>
+</div>
+</div>
+<div class="ing_single_card_box">
+<div class="iscb_top_wrap"><!-- <img src="https://aquaburn.org/home/images/img-single-top.png" alt=""> -->
+<p>Camellia Senensis <sup>12,13</sup></p>
+</div>
+<div class="iscb_content_wrap">
+<div class="icw_text_wrap">
+<div class="icw_inner_mob_img_wrap  hidden-lg hidden-md hidden-sm"><img src="https://aquaburn.org/home/images/icw-img3-mob.png" alt="" /></div>
+<p>Camellia sinensis, the plant from which green and black tea are derived, has ancient roots in Chinese and Japanese medicine for boosting energy and promoting longevity. It supports the production of brown fat by stimulating thermogenesis, potentially through its catechins, which boost the irisin hormone. As an added bonus, this plant also serves to support the body against modern environmental toxins.</p>
+</div>
+<div class="icw_img_wrap"><img src="https://aquaburn.org/home/images/icw-img3.png" alt="" /></div>
+</div>
+</div>
+<div class="ing_single_card_box">
+<div class="iscb_top_wrap"><!-- <img src="https://aquaburn.org/home/images/img-single-top.png" alt=""> -->
+<p>Fucoxanthin <sup>14,15</sup></p>
+</div>
+<div class="iscb_content_wrap">
+<div class="icw_text_wrap">
+<div class="icw_inner_mob_img_wrap hidden-lg hidden-md hidden-sm"><img src="https://aquaburn.org/home/images/icw-img4-mob.png" alt="" /></div>
+<p>Fucoxanthin, a carotenoid found in brown seaweed, has been used in traditional Asian diets for its health benefits. The primary benefit of this nutrient is fat-burning and metabolic activity. It also supports liver health and detoxification while promoting overall wellness.</p>
+</div>
+<div class="icw_img_wrap"><img src="https://aquaburn.org/home/images/icw-img4.png" alt="" /></div>
+</div>
+</div>
+<div class="ing_single_card_box">
+<div class="iscb_top_wrap"><!-- <img src="https://aquaburn.org/home/images/img-single-top.png" alt=""> -->
+<p>Panax Ginseng <sup>16,17</sup></p>
+</div>
+<div class="iscb_content_wrap">
+<div class="icw_text_wrap">
+<div class="icw_inner_mob_img_wrap hidden-lg hidden-md hidden-sm"><img src="https://aquaburn.org/home/images/icw-img5-mob.png" alt="" /></div>
+<p>Panax ginseng is a revered root in traditional Chinese medicine for over 2,000 years. It boosts thermogenesis and supports fat metabolism and energy expenditure. This powerful root also benefits mental clarity, boosts sex drive, supports healthy stress levels while contributing to overall well-being and vitality.</p>
+</div>
+<div class="icw_img_wrap"><img src="https://aquaburn.org/home/images/icw-img5.png" alt="" /></div>
+</div>
+</div>
+<div class="ing_single_card_box">
+<div class="iscb_top_wrap"><!-- <img src="https://aquaburn.org/home/images/img-single-top.png" alt=""> -->
+<p>Ginger <sup>18,19</sup></p>
+</div>
+<div class="iscb_content_wrap">
+<div class="icw_text_wrap">
+<div class="icw_inner_mob_img_wrap hidden-lg hidden-md hidden-sm"><img src="https://aquaburn.org/home/images/icw-img6-mob.png" alt="" /></div>
+<p>Ginger, a staple in ancient Ayurvedic medicine, has been used for centuries to aid digestion and support healthy inflammation levels. It stimulates the production of thermogenic fat by boosting thermogenesis and supports improved fat-burning and a faster metabolism. This versatile spice also supports healthy digestion and immune function.</p>
+</div>
+<div class="icw_img_wrap"><img src="https://aquaburn.org/home/images/icw-img6.png" alt="" /></div>
+</div>
+</div>
+<div class="ing_single_card_box">
+<div class="iscb_top_wrap"><!-- <img src="https://aquaburn.org/home/images/img-single-top.png" alt=""> -->
+<p>Cinnamon <sup>20,21</sup></p>
+</div>
+<div class="iscb_content_wrap">
+<div class="icw_text_wrap">
+<div class="icw_inner_mob_img_wrap hidden-lg hidden-md hidden-sm"><img src="https://aquaburn.org/home/images/icw-img7-mob.png" alt="" /></div>
+<p>Cinnamon, historically valued in ancient Egyptian and Chinese medicine, has long been used for its warming and supporting healthy circulation. It may stimulate the production of brown fat by supporting thermogenesis and boosting the irisin hormone. Other benefits include maintaining healthy blood sugar, making it beneficial for overall energy levels, supporting a healthy inflammation response, contributing to better health and well-being.</p>
+</div>
+<div class="icw_img_wrap"><img src="https://aquaburn.org/home/images/icw-img7.png" alt="" /></div>
+</div>
+</div>
+<div class="ing_single_card_box">
+<div class="iscb_top_wrap"><!-- <img src="https://aquaburn.org/home/images/img-single-top.png" alt=""> -->
+<p>Turmeric <sup>22,23</sup></p>
+</div>
+<div class="iscb_content_wrap">
+<div class="icw_text_wrap">
+<div class="icw_inner_mob_img_wrap hidden-lg hidden-md hidden-sm"><img src="https://aquaburn.org/home/images/icw-img8-mob.png" alt="" /></div>
+<p>Turmeric, a golden spice used for over 4,000 years in traditional Indian medicine, is renowned for its supporting the body&rsquo;s inflammation response. According to research, turmeric supports the increase of brown fat by promoting thermogenesis while boosting fat metabolism. It also plays a vital role in promoting joint health and providing antioxidant support for overall vitality.</p>
+</div>
+<div class="icw_img_wrap"><img src="https://aquaburn.org/home/images/icw-img8.png" alt="" /></div>
+</div>
+</div>
+<div class="ing_single_card_box">
+<div class="iscb_top_wrap"><!-- <img src="https://aquaburn.org/home/images/img-single-top.png" alt=""> -->
+<p>Piperine <sup>24,25</sup></p>
+</div>
+<div class="iscb_content_wrap">
+<div class="icw_text_wrap">
+<div class="icw_inner_mob_img_wrap hidden-lg hidden-md hidden-sm"><img src="https://aquaburn.org/home/images/icw-img9-mob.png" alt="" /></div>
+<p>Piperine, the active compound in black pepper, has been used in traditional medicine for centuries. The primary benefit of piperine is to help assist fat-burning and metabolic activity along with nutrient absorption. It&rsquo;s a powerful complement to other fat-burning ingredients and overall health support..</p>
+</div>
+<div class="icw_img_wrap"><img src="https://aquaburn.org/home/images/icw-img9.png" alt="" /></div>
+</div>
+</div>
+<p>And to elevate this potent formula even further, we&rsquo;ve included a special Detox Support Blend that helps support your body and brain against the growing presence of plastic particles, "forever" chemicals, and pharmaceutical toxins in our food and water.</p>
+<p class="underline_text"><em>Detoxification Support Blend</em></p>
+<div class="ing_single_card_box">
+<div class="iscb_top_wrap"><!-- <img src="https://aquaburn.org/home/images/img-single-top.png" alt=""> -->
+<p>Dandelion <sup>26</sup></p>
+</div>
+<div class="iscb_content_wrap">
+<div class="icw_text_wrap">
+<div class="icw_inner_mob_img_wrap hidden-lg hidden-md hidden-sm"><img src="https://aquaburn.org/home/images/icw-img10-mob.png" alt="" /></div>
+<p>Dandelion, used for centuries in traditional Native American medicine, supports detoxification by promoting liver health and aiding the body's natural filtration processes. It supports the body against toxins and foreign chemicals from the body. It also helps with water retention and supports overall digestive health, helping to support the body in a world of modern environmental pollutants.</p>
+</div>
+<div class="icw_img_wrap"><img src="https://aquaburn.org/home/images/icw-img10.png" alt="" /></div>
+</div>
+</div>
+<div class="ing_single_card_box">
+<div class="iscb_top_wrap"><!-- <img src="https://aquaburn.org/home/images/img-single-top.png" alt=""> -->
+<p>Milk thistle <sup>27</sup></p>
+</div>
+<div class="iscb_content_wrap">
+<div class="icw_text_wrap">
+<div class="icw_inner_mob_img_wrap hidden-lg hidden-md hidden-sm"><img src="https://aquaburn.org/home/images/icw-img11-mob.png" alt="" /></div>
+<p>Milk thistle is renowned for its ability to support liver detoxification. Its active compound, silymarin, support the liver against toxins, including plastic particles and modern chemicals. This powerful nutrient further helps support overall health in a toxic environment.</p>
+</div>
+<div class="icw_img_wrap"><img src="https://aquaburn.org/home/images/icw-img11.png" alt="" /></div>
+</div>
+</div>
+</div>
+<h3 class="plus_icon_text">+</h3>
+<h3 class="ing_2nd_hd">A Proprietary Blend of 7 Additional Health-Enhancing Extracts :</h3>
+</div>
+<div class="additional_ing_box">
+<div class="sngl_additional_ing">
+<div class="sa_ing_img_wrap"><img src="https://aquaburn.org/home/images/Beet-Root.png" alt="" /></div>
+<div class="sa_ing_text_wrap">
+<p>Beet Root</p>
+</div>
+</div>
+<div class="sngl_additional_ing">
+<div class="sa_ing_img_wrap"><img src="https://aquaburn.org/home/images/Hibiscus.png" alt="" /></div>
+<div class="sa_ing_text_wrap">
+<p>Hibiscus</p>
+</div>
+</div>
+<div class="sngl_additional_ing">
+<div class="sa_ing_img_wrap"><img src="https://aquaburn.org/home/images/Acai-Berry.png" alt="" /></div>
+<div class="sa_ing_text_wrap">
+<p>Acai Berry</p>
+</div>
+</div>
+<div class="sngl_additional_ing">
+<div class="sa_ing_img_wrap"><img src="https://aquaburn.org/home/images/Pomegranate.png" alt="" /></div>
+<div class="sa_ing_text_wrap">
+<p>Pomegranate</p>
+</div>
+</div>
+<div class="sngl_additional_ing">
+<div class="sa_ing_img_wrap"><img src="https://aquaburn.org/home/images/Cranberry.png" alt="" /></div>
+<div class="sa_ing_text_wrap">
+<p>Cranberry</p>
+</div>
+</div>
+<div class="sngl_additional_ing">
+<div class="sa_ing_img_wrap"><img src="https://aquaburn.org/home/images/Black-Currant.png" alt="" /></div>
+<div class="sa_ing_text_wrap">
+<p>Black Currant</p>
+</div>
+</div>
+<!--<div class="sngl_additional_ing">
+<div class="sa_ing_img_wrap"><img src="https://aquaburn.org/home/images/Grapefruit.png" alt="" /></div>
+<div class="sa_ing_text_wrap">
+<p>Grapefruit</p>
+</div>
+</div>-->
+<div class="sngl_additional_ing">
+<div class="sa_ing_img_wrap"><img src="https://aquaburn.org/home/images/Blue-Berry.png" alt="" /></div>
+<div class="sa_ing_text_wrap">
+<p>Blue Berry</p>
+</div>
+</div>
+</div>
+<div class="sub_container">
+<div class="ing_trust_badge_container"><img class="hidden-xs" src="https://aquaburn.org/home/images/ing-trust-badges-new.png" alt="" /> <img class="hidden-lg hidden-md hidden-sm" src="https://aquaburn.org/home/images/ing-trust-badges-mobile-new.png" alt="" /></div>
+</div>
+</div>
+</div>
+<div class="composition_info_sec">
+<div class="container">
+<div class="sub_container">
+<h2><span>AquaBurn&rsquo;s</span> Unique Nutrient Composition Works In Harmony To Deliver a Powerful Synergistic Effect.</h2>
+<p>When you combine these powerful nutrients in the right quantities, they amplify each other&rsquo;s metabolic effects.</p>
+<p class="cis_mob_img_abv_space">As a result, you can experience the incredible benefits of thermogenesis, a faster metabolism, fat burning and the higher energy levels you'll enjoy every day.</p>
+<div class="cis_mob_img hidden-lg hidden-md hidden-sm"><img src="https://aquaburn.org/" alt="" /></div>
+<p>As your body adjusts to <strong>AquaBurn</strong> , you&rsquo;ll notice more consistent vitality throughout the day, healthy mental clarity and the confidence to tackle activities you&rsquo;ve been putting off. Plus, you&rsquo;ll start to feel lighter, healthier, and more in control of your body and well-being.</p>
+<p><strong>AquaBurn</strong> was created with only one thing in mind... to give you everything you need to live your best life.</p>
+</div>
+</div>
+</div>
+<div class="bonus_sec">
+<div class="container">
+<div class="sub_container">
+<h2>Order 3 or 6 Bottles and Get <br /><span>3 Incredible Bonuses! + FREE SHIPPING</span></h2>
+<div class="bonus_all_card_box_container">
+<div class="bonus_single_card_box">
+<div class="bonus_top_wrap"><!-- <img src="https://aquaburn.org/home/images/img-single-top.png" alt=""> -->
+<p><span>Bonus #1</span> : Anti-Aging Superfoods</p>
+</div>
+<div class="bonus_content_wrap">
+<div class="bcw_text_wrap">
+<div class="bcw_img_wrap_mob hidden-lg hidden-md hidden-sm"><img src="https://aquaburn.org/home/images/Anti-aging Superfoods-Ebook2.png" alt="" /></div>
+<p>Discover breakthrough methods you can do from home to boost energy and help you feel years younger than your real age.</p>
+<p>Power up your daily energy levels, sleep better and boost your love life with our amazing aphrodisiac foods &amp; drinks.</p>
+</div>
+<div class="bcw_img_wrap"><img src="https://aquaburn.org/home/images/Anti-aging Superfoods-Ebook2.png" alt="" /></div>
+</div>
+</div>
+<div class="bonus_single_card_box">
+<div class="bonus_top_wrap"><!-- <img src="https://aquaburn.org/home/images/img-single-top.png" alt=""> -->
+<p><span>Bonus #2</span> : Delicious Detox Smoothies</p>
+</div>
+<div class="bonus_content_wrap">
+<div class="bcw_text_wrap">
+<div class="bcw_img_wrap_mob hidden-lg hidden-md hidden-sm"><img src="https://aquaburn.org/home/images/Delicious Detox Smoothies-Ebook2.png" alt="" /></div>
+<p>These delicious, nutrient-rich smoothies will have you bursting with energy all day long. The herbs, foods and spices allow you to curb cravings and help you to stay fuller for longer.</p>
+<p>They also help your body support a healthy immune system.</p>
+</div>
+<div class="bcw_img_wrap"><img src="https://aquaburn.org/home/images/Delicious Detox Smoothies-Ebook2.png" alt="" /></div>
+</div>
+</div>
+<div class="bonus_single_card_box">
+<div class="bonus_top_wrap"><!-- <img src="https://aquaburn.org/home/images/img-single-top.png" alt=""> -->
+<p><span>Bonus #3</span> : Cheat Your Way Slim</p>
+</div>
+<div class="bonus_content_wrap">
+<div class="bcw_text_wrap">
+<div class="bcw_img_wrap_mob hidden-lg hidden-md hidden-sm"><img src="https://aquaburn.org/home/images/Cheat Your Way Slim-Ebook2.png" alt="" /></div>
+<p>Discover a unique meal timing method proven to promote healthy weight loss...all while helping you boost your energy levels and feel great when you look in the mirror!</p>
+<p>Imagine how much more fun life will be!</p>
+</div>
+<div class="bcw_img_wrap"><img src="https://aquaburn.org/home/images/Cheat Your Way Slim-Ebook2.png" alt="" /></div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+<div class="guarantee_sec">
+<div class="container">
+<div class="sub_container">
+<div class="guarantee_img_wrap"><img class="hidden-xs" src="https://aquaburn.org/home/images/guarantee-box.png" alt="" /> <img class="hidden-lg hidden-md hidden-sm" src="https://aquaburn.org/home/images/guarantee-box-mob.png" alt="" /></div>
+</div>
+</div>
+</div>
+<section class="twelve_sec">
+<div class="container">
+<div class="sub_container">
+<h2 class="third_cmn_header">Experience a Powerful Transformation with Life-Changing Benefits</h2>
+<div class="ts_right_image_wrap"><img src="https://aquaburn.org/home/images/products-eptlcb.png" alt="" />
+<div class="ts_right_image_overlay"></div>
+</div>
+<p><strong>AquaBurn</strong> is a unique formula that floods your body with metabolism - boosting nutrients, supporting your body&rsquo;s natural fat - burning processes and overall health.</p>
+<p>These powerful ingredients help activate t he process of thermogenesis in your body, boosting metabolism, increasing fat loss and skyrocketing your energy levels. As your body burns more calories and fat efficiently, you&rsquo;ll feel lighter and more energized.</p>
+<p><strong>AquaBurn</strong> gives you everything you need to support healthy weight loss and increase vitality...</p>
+<p class="empt_mrgb_chang">So you can become the leanest, most vibrant, and energetic version of yourself!</p>
+<div class="ts_blue_box_wrap"><img class="hidden-xs" src="https://aquaburn.org/home/images/Blue-Bar.png" alt="" /> <img class="hidden-lg hidden-md hidden-sm" src="https://aquaburn.org/home/images/Blue-Bar-mob.png" alt="" /></div>
+<p class="twelve_sec_mrg_btm_32">Imagine cleaning your body from the inside out, boosting your metabolism, transforming your body into a <strong>natural fat-melting furnace and boosting the flow of vital nutrients and fresh oxygen to every inch of your body...</strong></p>
+<p>leading to:</p>
+<div class="all_chk_lst_container">
+<ul class="cnm_check_list">
+<li>Accelerated Fat Loss</li>
+<li>Faster Metabolism</li>
+<li>Enhanced Energy Levels and Vitality</li>
+<li>Improved Mental Clarity and Focus</li>
+<li>Boosted Confidence and Self - Esteem</li>
+<li>Incr eased Physical Performance and Stamina</li>
+<li>Maintaining Balanced Blood Sugar Levels</li>
+<li>Supporting a Healthy Immune System</li>
+</ul>
+<div class="twelve_sec_grid_img_box hidden-xs">
+<div class="twelve_sec_grid_img_box_inner "><img src="https://aquaburn.org/home/images/twelve-sec-grid-img.png" alt="" /></div>
+</div>
+<div class="tsgib_mobile_wra hidden-lg hidden-md hidden-sm"><img src="https://aquaburn.org/home/images/twelve-sec-grid-img.png" /></div>
+</div>
+</div>
+</div>
+</section>
+<div class="product_section_cmn">
+<div class="container">
+<div class="sub_container">
+<h2>To Get Started With AquaBurn Today!</h2>
+<h2>Simply Click Below And Take Advantage Of This <span>Unique Special Offer...</span></h2>
+<!-- For Desktop Start-->
+<div class="all_bottle_container hidden-xs">
+<div class="row">
+<div class="col-md-4">
+<div class="single_bottle_wrap sbw_1_pack">
+<div class="sb_top">1 Bottle</div>
+<div class="sb_pkg_info">Sample Package</div>
+<div class="sb_content_wrap">
+<div class="day_of_sply">30-day supply</div>
+<div class="pro_img_wrap"><img src="https://aquaburn.org/home/images/1btl-Products-nd-bonous.png" alt="" /></div>
+<div class="pro_sngl_price"><span>$79</span><span>/ Bottle</span></div>
+<a href="#" class="buy_now_btn"> <img src="https://aquaburn.org/home/images/Button.png" alt="" /> </a>
+<div class="shipping_info">
+<div class="fst_dlvry_logo"><img src="https://aquaburn.org/home/images/fast-delivery.png" alt="" /></div>
+<div class="shipng_stts">+ $9.95 Shipping</div>
+</div>
+<div class="payment_wrap"><img src="https://aquaburn.org/home/images/paymeny-option-img.png" alt="" /></div>
+</div>
+</div>
+</div>
+<div class="col-md-4">
+<div class="single_bottle_wrap sbw_6_pack">
+<div class="sb_top">6 Bottle</div>
+<div class="sb_pkg_info">Most Popular</div>
+<div class="sb_content_wrap">
+<div class="day_of_sply">180-day supply</div>
+<div class="pro_img_wrap"><img src="https://aquaburn.org/home/images/6btl-Products-nd-bonous-new.png" alt="" /></div>
+<div class="pro_sngl_price"><span>$39</span><span>/ Bottle<br />$234 total<br /></span></div>
+<a href="#" class="buy_now_btn"> <img src="https://aquaburn.org/home/images/Button.png" alt="" /> </a>
+<div class="shipping_info">
+<div class="fst_dlvry_logo"><img src="https://aquaburn.org/home/images/fast-delivery.png" alt="" /></div>
+<div class="shipng_stts">Free US Shipping</div>
+</div>
+<div class="payment_wrap"><img src="https://aquaburn.org/home/images/paymeny-option-img.png" alt="" /></div>
+</div>
+</div>
+</div>
+<div class="col-md-4">
+<div class="single_bottle_wrap sbw_3_pack">
+<div class="sb_top">3 Bottle</div>
+<div class="sb_pkg_info">Great Value</div>
+<div class="sb_content_wrap">
+<div class="day_of_sply">90-day supply</div>
+<div class="pro_img_wrap"><img src="https://aquaburn.org/home/images/3btl-Products-nd-bonous-new.png" alt="" /></div>
+<div class="pro_sngl_price"><span>$59</span><span>/ Bottle<br />$177 total<br /></span></div>
+<a href="#" class="buy_now_btn"> <img src="https://aquaburn.org/home/images/Button.png" alt="" /> </a>
+<div class="shipping_info">
+<div class="fst_dlvry_logo"><img src="https://aquaburn.org/home/images/fast-delivery.png" alt="" /></div>
+<div class="shipng_stts">+ Shipping</div>
+</div>
+<div class="payment_wrap"><img src="https://aquaburn.org/home/images/paymeny-option-img.png" alt="" /></div>
+</div>
+</div>
+</div>
+</div>
+</div>
+<!-- For Mobile Start-->
+<div class="all_bottle_container hidden-lg hidden-md hidden-sm">
+<div class="row">
+<div class="col-md-4">
+<div class="single_bottle_wrap sbw_6_pack">
+<div class="sb_pkg_info">Most Popular</div>
+<div class="sb_content_wrap">
+<div class="scw_left">
+<div class="bottle_info">6 Bottle</div>
+<div class="day_of_sply">180-day supply</div>
+<div class="pro_img_wrap"><img src="https://aquaburn.org/home/images/6btl-Products-nd-bonous-new.png" alt="" /></div>
+</div>
+<div class="scw_right">
+<div class="pro_sngl_price"><span>$39</span><span>/ Bottle</span></div>
+<a href="#" class="buy_now_btn"> <img src="https://aquaburn.org/home/images/Button-mob.png" alt="" /> </a>
+<div class="shipping_info">
+<div class="fst_dlvry_logo"><img src="https://aquaburn.org/home/images/fast-delivery.png" alt="" /></div>
+<div class="shipng_stts">Free US Shipping</div>
+</div>
+<div class="payment_wrap"><img src="https://aquaburn.org/home/images/paymeny-option-img.png" alt="" /></div>
+</div>
+</div>
+</div>
+</div>
+<div class="col-md-4">
+<div class="single_bottle_wrap sbw_3_pack">
+<div class="sb_pkg_info">Great Value</div>
+<div class="sb_content_wrap">
+<div class="scw_left">
+<div class="bottle_info">3 Bottle</div>
+<div class="day_of_sply">90-day supply</div>
+<div class="pro_img_wrap"><img src="https://aquaburn.org/home/images/3btl-Products-nd-bonous-new.png" alt="" /></div>
+</div>
+<div class="scw_right">
+<div class="pro_sngl_price"><span>$59</span><span>/ Bottle</span></div>
+<a href="#" class="buy_now_btn"> <img src="https://aquaburn.org/home/images/Button-mob.png" alt="" /> </a>
+<div class="shipping_info">
+<div class="fst_dlvry_logo"><img src="https://aquaburn.org/home/images/fast-delivery.png" alt="" /></div>
+<div class="shipng_stts">+ Shipping</div>
+</div>
+<div class="payment_wrap"><img src="https://aquaburn.org/home/images/paymeny-option-img.png" alt="" /></div>
+</div>
+</div>
+</div>
+</div>
+<div class="col-md-4">
+<div class="single_bottle_wrap sbw_1_pack"><!-- <div class="sb_top">
+                                    1 Bottle
+                                </div> -->
+<div class="sb_pkg_info">Sample Package</div>
+<div class="sb_content_wrap">
+<div class="scw_left">
+<div class="bottle_info">1 Bottle</div>
+<div class="day_of_sply">30-day supply</div>
+<div class="pro_img_wrap"><img src="https://aquaburn.org/home/images/1btl-Products-nd-bonous.png" alt="" /></div>
+</div>
+<div class="scw_right">
+<div class="pro_sngl_price"><span>$79</span><span>/ Bottle</span></div>
+<a href="#" class="buy_now_btn"> <img src="https://aquaburn.org/home/images/Button-mob.png" alt="" /> </a>
+<div class="shipping_info">
+<div class="fst_dlvry_logo"><img src="https://aquaburn.org/home/images/fast-delivery.png" alt="" /></div>
+<div class="shipng_stts">+ Shipping</div>
+</div>
+<div class="payment_wrap"><img src="https://aquaburn.org/home/images/paymeny-option-img.png" alt="" /></div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+<section class="faq-sec" id="faq-sec">
+<div class="container">
+<div class="sub_container">
+<div class="row mr-dv-1">
+<div class="col-md-12 pad-m-0">
+<h2 class="faq-hd">Frequently Asked Questions</h2>
+<ul>
+<li><a href="#accordion1" class="accordion-trigger collapsed" data-accord-group="group1" aria-controls="accordion1" aria-expanded="false"> What is AquaBurn? </a>
+<div id="accordion1" class="accordion-content collapsed" aria-expanded="false" style="height: 0px;">
+<div class="box-faq">
+<p>AquaBurn is a dietary supplement used to:</p>
+<ul>
+<li>support weight loss</li>
+<li>support a faster metabolism</li>
+<li>support healthy blood sugar</li>
+<li>boost energy</li>
+<li>improve digestion</li>
+</ul>
+<p>AquaBurn contains a variety of potent, 100% natural nutrients that are highly beneficial to the human body.</p>
+</div>
+</div>
+</li>
+<li><a href="#accordion2" class="accordion-trigger collapsed" data-accord-group="group1" aria-expanded="false" aria-controls="accordion2"> How do I take AquaBurn?</a>
+<div id="accordion2" class="accordion-content collapsed" aria-expanded="false">
+<div class="box-faq">
+<p>Simply mix one scoop of AquaBurn into a glass of water or in your favorite beverage and drink it down. We recommend taking AquaBurn in the morning to get the best results.</p>
+</div>
+</div>
+</li>
+<li><a href="#accordion3" class="accordion-trigger collapsed" data-accord-group="group1" aria-expanded="false" aria-controls="accordion3">What are the ingredients inside AquaBurn ?</a>
+<div id="accordion3" class="accordion-content collapsed" aria-expanded="false">
+<div class="box-faq">
+<p>AquaBurn&rsquo;s ingredients are shown below:</p>
+<div class="sup_fact_wrap"><img src="https://aquaburn.org/private-members-sale/images/supplement-facts-ab.jpg" alt="img" class="img-responsive glu-logo" /></div>
+</div>
+</div>
+</li>
+<!--<li>
+                            <a href="#" class="accordion-trigger" data-accord-group="group1">Is Red Boost Safe?</a>
+                            <div id="accordion33" class="accordion-content collapsed">
+                                <p>Red Boost is an all-natural formula that contains only ingredients that are of the highest possible standard and tested for highest purity and potency. Red Boost is manufactured here in the USA in an FDA registered facility that follows the GMP (good manufacturing practices) guidelines.</p>
+                            </div>
+                        </li>-->
+<li><a href="#accordion4" class="accordion-trigger collapsed" data-accord-group="group1" aria-expanded="false" aria-controls="accordion4">How is AquaBurn made?</a>
+<div id="accordion4" class="accordion-content collapsed" aria-expanded="false">
+<div class="box-faq">
+<p>AquaBurn is an all-natural formula that contains only ingredients that support a healthy lifestyle.</p>
+<p>It is manufactured here in the USA in an FDA-registered facility that follows the GMP (good manufacturing practices) guidelines.</p>
+<p>The ingredients used are of the highest possible standard and tested for the highest purity and potency.</p>
+<p>AquaBurn is not a stimulant, it&rsquo;s not habit-forming and it tastes delicious.</p>
+</div>
+</div>
+</li>
+<li><a href="#accordion5" class="accordion-trigger collapsed" data-accord-group="group1" aria-expanded="false" aria-controls="accordion5">Will AquaBurn help me lose weight?</a>
+<div id="accordion5" class="accordion-content collapsed" aria-expanded="false">
+<div class="box-faq">
+<p>AquaBurn contains ingredients proven to support metabolism, healthy blood sugar and digestion.</p>
+<p>We recommend that when you take AquaBurn, you follow the advice and strategies in the free bonus books included with your order to get the best possible results in the shortest time.</p>
+<p>Every individual is different and results will vary. It may take you longer to get the best results, depending on your body type, age, sex and health.</p>
+</div>
+</div>
+</li>
+<li><a href="#accordion6" class="accordion-trigger collapsed" data-accord-group="group1" aria-expanded="false" aria-controls="accordion6">Can I take AquaBurn with my medication or if I have a medical condition?</a>
+<div id="accordion6" class="accordion-content collapsed" aria-expanded="false">
+<div class="box-faq">
+<p>We recommend that you consult with a physician if you have been diagnosed with a medical condition, if you suspect a medical condition, or are using medication.</p>
+</div>
+</div>
+</li>
+<li><a href="#accordion7" class="accordion-trigger collapsed" data-accord-group="group1" aria-expanded="false" aria-controls="accordion7">Can I take AquaBurn with other supplements?</a>
+<div id="accordion7" class="accordion-content collapsed" aria-expanded="false">
+<div class="box-faq">
+<p>AquaBurn should be compatible with other supplements without any problems or adverse effects.</p>
+<p>However, we do not recommend you take AquaBurn together with supplements containing similar ingredients.</p>
+</div>
+</div>
+</li>
+<li><a href="#accordion8" class="accordion-trigger collapsed" data-accord-group="group1" aria-expanded="false" aria-controls="accordion8"> Does AquaBurn contain allergens? </a>
+<div id="accordion8" class="accordion-content collapsed" aria-expanded="false">
+<div class="box-faq">
+<p>AquaBurn contains no known allergens. It&rsquo;s free from gluten, dairy, soy, wheat, barley and animal products.</p>
+</div>
+</div>
+</li>
+<li><a href="#accordion9" class="accordion-trigger collapsed" data-accord-group="group1" aria-expanded="false" aria-controls="accordion9">Will AquaBurn really work for me? </a>
+<div id="accordion9" class="accordion-content collapsed" aria-expanded="false">
+<div class="box-faq">
+<p>AquaBurn is proven to support healthy weight loss, maintain healthy digestion and energy levels.</p>
+<p>It&rsquo;s a powerful and unique blend that is helping thousands of men and women in many different countries.</p>
+<p>It makes no difference if you&rsquo;re a man or a woman, if you&rsquo;re 60 or 30 years of age. You can get impressive results by taking AquaBurn daily, ideally for 3 to 6 months.</p>
+<p>You could notice the difference in a few short days or in a week.</p>
+<p>Maybe it&rsquo;ll take a month or two to notice the impressive results you dream of by taking AquaBurn each day.</p>
+<p>Either way, we believe you&rsquo;ll experience great results from the formula, thanks to its unique combination of powerful nutrients.</p>
+</div>
+</div>
+</li>
+<li><a href="#accordion10" class="accordion-trigger collapsed" data-accord-group="group1" aria-expanded="false" aria-controls="accordion10">What if AquaBurn doesn&rsquo;t work for me? </a>
+<div id="accordion10" class="accordion-content collapsed" aria-expanded="false">
+<div class="box-faq">
+<p>We&rsquo;re very confident that you&rsquo;ll benefit from AquaBurn.</p>
+<p>However, if AquaBurn is less than satisfying for you, feel free to contact us directly to request a prompt refund of your purchase.</p>
+<p>Results vary for every man or woman. It may take you longer to notice the positive effects. Or it may be quick.</p>
+<p>Even if AquaBurn gets amazing results for many people, we know that no supplement or medication has a 100% success rate.</p>
+<p>That&rsquo;s why you&rsquo;re covered by our 100% money-back satisfaction guarantee.</p>
+</div>
+</div>
+</li>
+<li><a href="#accordion11" class="accordion-trigger collapsed" data-accord-group="group1" aria-expanded="false" aria-controls="accordion11">How fast will I receive my order? </a>
+<div id="accordion11" class="accordion-content collapsed" aria-expanded="false">
+<div class="box-faq">
+<p>Orders are processed and shipped within 2-3 days and should arrive in 5-7 days if you&rsquo;re in the US or 10-12 days if you&rsquo;re outside the US, depending on customs.</p>
+</div>
+</div>
+</li>
+<li><a href="#accordion12" class="accordion-trigger collapsed" data-accord-group="group1" aria-expanded="false" aria-controls="accordion12">I would like to order more bottles or modify my existing order. What do I do? </a>
+<div id="accordion12" class="accordion-content collapsed" aria-expanded="false">
+<div class="box-faq">
+<p>For any enquiries and changes to your orders, please contact our support department whose contact details are below</p>
+</div>
+</div>
+</li>
+<li><a href="#accordion13" class="accordion-trigger collapsed" data-accord-group="group1" aria-expanded="false" aria-controls="accordion13">How do I request a refund? </a>
+<div id="accordion13" class="accordion-content collapsed" aria-expanded="false">
+<div class="box-faq">
+<p>Your 180-day guarantee offers you full protection when you buy AquaBurn. It means that you are entitled to a full refund if, for any reason, you are not satisfied with AquaBurn.</p>
+<p>Every individual is different and some people get impressive results from AquaBurn in less time, whereas for others it takes a few months.</p>
+<p>We recommend trying AquaBurn for longer to experience full benefits rather than giving up early which gives you no chance of success. You have 180 days to decide if AquaBurn is for you.</p>
+<p>If you&rsquo;d still like to request a refund, even after using up all of your supply of AquaBurn, please get in touch with our support department whose contact details are below.</p>
+</div>
+</div>
+</li>
+<li><a href="#accordion14" class="accordion-trigger collapsed" data-accord-group="group1" aria-expanded="false" aria-controls="accordion14">How long will it take for my order to arrive? </a>
+<div id="accordion14" class="accordion-content collapsed" aria-expanded="false">
+<div class="box-faq">
+<p>For more information on shipping times <a href="#" class="link-color">[click here]</a></p>
+</div>
+</div>
+</li>
+<!--<li><a href="#" class="accordion-trigger collapsed" data-accord-group="group1" aria-expanded="false" aria-controls="accordion12"> What should I do if my order arrives damaged?</a>
+        <div id="accordion12" class="accordion-content collapsed" aria-expanded="false">
+        <div class="box-faq">
+        <p>If your order arrives damaged, please contact our customer support team immediately. We may request photos of the damaged items and packaging to assist with the claims process. We will work with you to resolve the issue and ensure that you receive a replacement or refund as necessary.</p>
+        </div>
+        </div>
+        </li>--></ul>
+</div>
+</div>
+</div>
+</div>
+</section>
+<div class="product_section_cmn">
+<div class="container">
+<div class="sub_container">
+<h2>To Get Started With AquaBurn Today!</h2>
+<h2>Simply Click Below And Take Advantage Of This <span>Unique Special Offer...</span></h2>
+<!-- For Desktop Start-->
+<div class="all_bottle_container hidden-xs">
+<div class="row">
+<div class="col-md-4">
+<div class="single_bottle_wrap sbw_1_pack">
+<div class="sb_top">1 Bottle</div>
+<div class="sb_pkg_info">Sample Package</div>
+<div class="sb_content_wrap">
+<div class="day_of_sply">30-day supply</div>
+<div class="pro_img_wrap"><img src="https://aquaburn.org/home/images/1btl-Products-nd-bonous.png" alt="" /></div>
+<div class="pro_sngl_price"><span>$79</span><span>/ Bottle</span></div>
+<a href="#" class="buy_now_btn"> <img src="https://aquaburn.org/home/images/Button.png" alt="" /> </a>
+<div class="shipping_info">
+<div class="fst_dlvry_logo"><img src="https://aquaburn.org/home/images/fast-delivery.png" alt="" /></div>
+<div class="shipng_stts">+ $9.95 Shipping</div>
+</div>
+<div class="payment_wrap"><img src="https://aquaburn.org/home/images/paymeny-option-img.png" alt="" /></div>
+</div>
+</div>
+</div>
+<div class="col-md-4">
+<div class="single_bottle_wrap sbw_6_pack">
+<div class="sb_top">6 Bottle</div>
+<div class="sb_pkg_info">Most Popular</div>
+<div class="sb_content_wrap">
+<div class="day_of_sply">180-day supply</div>
+<div class="pro_img_wrap"><img src="https://aquaburn.org/home/images/6btl-Products-nd-bonous-new.png" alt="" /></div>
+<div class="pro_sngl_price"><span>$39 <br /></span><span>/ Bottle<br />&nbsp;$234 total<br /></span></div>
+<a href="#" class="buy_now_btn"> <img src="https://aquaburn.org/home/images/Button.png" alt="" /><br /></a>
+<div class="shipping_info">
+<div class="fst_dlvry_logo"><img src="https://aquaburn.org/home/images/fast-delivery.png" alt="" /></div>
+<div class="shipng_stts">Free US Shipping</div>
+</div>
+<div class="payment_wrap"><img src="https://aquaburn.org/home/images/paymeny-option-img.png" alt="" /></div>
+</div>
+</div>
+</div>
+<div class="col-md-4">
+<div class="single_bottle_wrap sbw_3_pack">
+<div class="sb_top">3 Bottle</div>
+<div class="sb_pkg_info">Great Value</div>
+<div class="sb_content_wrap">
+<div class="day_of_sply">90-day supply</div>
+<div class="pro_img_wrap"><img src="https://aquaburn.org/home/images/3btl-Products-nd-bonous-new.png" alt="" /></div>
+<div class="pro_sngl_price"><span>$59</span><span>/ Bottle<br />&nbsp;$177 total<br /></span></div>
+<a href="#" class="buy_now_btn"> <img src="https://aquaburn.org/home/images/Button.png" alt="" /> </a>
+<div class="shipping_info">
+<div class="fst_dlvry_logo"><img src="https://aquaburn.org/home/images/fast-delivery.png" alt="" /></div>
+<div class="shipng_stts">+ Shipping</div>
+</div>
+<div class="payment_wrap"><img src="https://aquaburn.org/home/images/paymeny-option-img.png" alt="" /></div>
+</div>
+</div>
+</div>
+</div>
+</div>
+<!-- For Mobile Start-->
+<div class="all_bottle_container hidden-lg hidden-md hidden-sm">
+<div class="row">
+<div class="col-md-4">
+<div class="single_bottle_wrap sbw_6_pack">
+<div class="sb_pkg_info">Most Popular</div>
+<div class="sb_content_wrap">
+<div class="scw_left">
+<div class="bottle_info">6 Bottle</div>
+<div class="day_of_sply">180-day supply</div>
+<div class="pro_img_wrap"><img src="https://aquaburn.org/home/images/6btl-Products-nd-bonous-new.png" alt="" /></div>
+</div>
+<div class="scw_right">
+<div class="pro_sngl_price"><span>$39</span><span>/ Bottle</span></div>
+<a href="#" class="buy_now_btn"> <img src="https://aquaburn.org/home/images/Button-mob.png" alt="" /> </a>
+<div class="shipping_info">
+<div class="fst_dlvry_logo"><img src="https://aquaburn.org/home/images/fast-delivery.png" alt="" /></div>
+<div class="shipng_stts">Free US Shipping</div>
+</div>
+<div class="payment_wrap"><img src="https://aquaburn.org/home/images/paymeny-option-img.png" alt="" /></div>
+</div>
+</div>
+</div>
+</div>
+<div class="col-md-4">
+<div class="single_bottle_wrap sbw_3_pack">
+<div class="sb_pkg_info">Great Value</div>
+<div class="sb_content_wrap">
+<div class="scw_left">
+<div class="bottle_info">3 Bottle</div>
+<div class="day_of_sply">90-day supply</div>
+<div class="pro_img_wrap"><img src="https://aquaburn.org/home/images/3btl-Products-nd-bonous-new.png" alt="" /></div>
+</div>
+<div class="scw_right">
+<div class="pro_sngl_price"><span>$59</span><span>/ Bottle</span></div>
+<a href="#" class="buy_now_btn"> <img src="https://aquaburn.org/home/images/Button-mob.png" alt="" /> </a>
+<div class="shipping_info">
+<div class="fst_dlvry_logo"><img src="https://aquaburn.org/home/images/fast-delivery.png" alt="" /></div>
+<div class="shipng_stts">+ Shipping</div>
+</div>
+<div class="payment_wrap"><img src="https://aquaburn.org/home/images/paymeny-option-img.png" alt="" /></div>
+</div>
+</div>
+</div>
+</div>
+<div class="col-md-4">
+<div class="single_bottle_wrap sbw_1_pack"><!-- <div class="sb_top">
+                                    1 Bottle
+                                </div> -->
+<div class="sb_pkg_info">Sample Package</div>
+<div class="sb_content_wrap">
+<div class="scw_left">
+<div class="bottle_info">1 Bottle</div>
+<div class="day_of_sply">30-day supply</div>
+<div class="pro_img_wrap"><img src="https://aquaburn.org/home/images/1btl-Products-nd-bonous.png" alt="" /></div>
+</div>
+<div class="scw_right">
+<div class="pro_sngl_price"><span>$79</span><span>/ Bottle</span></div>
+<a href="#" class="buy_now_btn"> <img src="https://aquaburn.org/home/images/Button-mob.png" alt="" /> </a>
+<div class="shipping_info">
+<div class="fst_dlvry_logo"><img src="https://aquaburn.org/home/images/fast-delivery.png" alt="" /></div>
+<div class="shipng_stts">+ Shipping</div>
+</div>
+<div class="payment_wrap"><img src="https://aquaburn.org/home/images/paymeny-option-img.png" alt="" /></div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+<div class="refe_sec">
+<div class="container">
+<div class="sub_container">
+<h3>References</h3>
+<ol>
+<li>How brown fat improves metabolism - https://www.nih.gov/news-events/nih-research-matters/how-brown-fat-improves-metabolism#:~:text= Metabolism%20can%20be%20impacted%20by,metabolic%20changes%20in%20the%20body</li>
+<li>Brown adipose tissue and aging - https://www.sciencedirect.com/science/article/pii/S0531556523001390</li>
+<li>Cool Temperature Alters Human Fat and Metabolism-https://www.nih.gov/news-events/nih-research-matters/cool-temperature-alters-human-fat-metabolism</li>
+<li>New research may explain why evolution made humans 'fat' - https://www.medicalnews today.com/articles/325668</li>
+<li>Human body temperature has decreased in United States, study finds - https://med.stanford.edu/news/all-news/2020/01/human-body-temperature-has-decreased-in-united-states.html</li>
+<li>Effect of Cold Water Immersion on Metabolic Rate in Humans - https://journals.aiac.org.au/index.php/IJKSS/article/view/3356</li>
+<li>Irisin and FGF21 are cold-induced endocrine activators of brown fat function in humans - https://pmc.ncbi.nlm.nih.gov/articles/PMC7647184/</li>
+<li>Deciphering the Anti-obesity Benefits of Resveratrol - https://pmc.ncbi.nlm.nih.gov/articles/PMC6610334/</li>
+<li>Resveratrol and Immune Cells: A Link to Improve Human Health - https://pubmed.ncbi.nlm.nih.gov/35056739/</li>
+<li>Quercetin alleviates high-fat diet-induced inflammation in brown adipose tissue - https://www.sciencedirect.com/science/article/pii/S1756464621002632</li>
+<li>What are the benefits of quercetin? - https://www.medicalnewstoday.com/articles/324170</li>
+<li>Tea catechin and caffeine activate brown adipose tissue and increase cold-induced thermogenic capacity in humans - https://pubmed.ncbi.nlm.nih.gov/28275131/</li>
+<li>A Comprehensive Insight on the Health Benefits and Phytoconstituents of Camellia sinensis - https://pmc.ncbi.nlm.nih.gov/articles/PMC6826564/</li>
+<li>Fucoxanthin and lipid metabolism - https://pubmed.ncbi.nlm.nih.gov/26141943/</li>
+<li>Fucoxanthin: A Promising Medicinal and Nutritional Ingredient - https://pmc.ncbi.nlm.nih.gov/articles/PMC4461761/</li>
+<li>Ginsenoside Rb2 Alleviates Obesity by Activation of Brown Fat and Induction of Browning of White Fat - https://pmc.ncbi.nlm.nih.gov/articles/PMC6428988/</li>
+<li>What are the health benefits of ginseng? - https://www.medicalnewstoday.com/articles/262982</li>
+<li>The effects of ginger intake on weight loss and metabolic profiles among overweight and obese subjects - https://pubmed.ncbi.nlm.nih.gov/29393665/</li>
+<li>The Amazing and Mighty Ginger - https://www.ncbi.nlm.nih.gov/books/NBK92775/</li>
+<li>Cinnamon induces browning in subcutaneous adipocytes - https://pmc.ncbi.nlm.nih.gov/articles/PMC5446408/</li>
+<li>What's to know about cinnamon powder - https://www.medicalnewstoday.com/articles/318382</li>
+<li>Curcumin induces brown fat-like phenotype in 3T3-L1 and primary white adipocytes - https://pubmed.ncbi.nlm.nih.gov/26456563/</li>
+<li>Health Benefits of Turmeric - https://www.webmd.com/diet/ss/slideshow-turmeric</li>
+<li>Brown Adipose Tissue, Diet-Induced Thermogenesis, and Thermogenic Food Ingredients - https://www.frontiersin.org/journals/endocrinology/articles/10.3389/fendo.2020.00222/full</li>
+<li>Piperine and Its Role in Chronic Diseases - https://pubmed.ncbi.nlm.nih.gov/27671817/</li>
+<li>11 Health benefits of dandelion - https://www.medicalnewstoday.com/articles/324083</li>
+<li>The benefits of milk thistle - https://www.medicalnewstoday.com/articles/320362</li>
+<!-- Human body temperature has decreased in United States, study finds -
+                    https://med.stanford.edu/news/all - news/2020/01/human - body - temperature - has - decreased - in -
+                    united - states.html
+
+                    AquaBurn Home Page Copy-2.docx 6. Effect of Cold Water Immersion on Metabolic Rate in Humans -
+                    https://journals.aiac.org.au/index.php/IJKSS/article/view/3356
+
+                    Irisin and FGF21 are cold - induced endocrine activators of brown fat function in humans -
+                    https://pmc.ncbi.nlm.nih.gov/articles/PMC7647184/
+
+                    Deciphering the Anti - obesity Benefit s of Resveratrol -
+                    https://pmc.ncbi.nlm.nih.gov/articles/PMC6610334/
+
+                    Resveratrol and Immune Cells: A Link to Improve Human Health -
+                    https://pubmed.ncbi.nlm.nih.gov/35056739/
+
+                    Quercetin alleviates high - fat diet - induced inflammation in brown adipose ti ssue -
+                    https://www.sciencedirect.com/science/article/pii/S1756464621002632
+
+                    What are the benefits of quercetin? - https://www.medicalnewstoday.com/articles/324170
+
+                    Tea catechin and caffeine activate brown adipose tissue and increase cold - induced ther mogenic
+                    capacity in humans - https://pubmed.ncbi.nlm.nih.gov/28275131/
+
+                    A Comprehensive Insight on the Health Benefits and Phytoconstituents of Camellia sinensis -
+                    https://pmc.ncbi.nlm.nih.gov/articles/PMC6826564/
+
+                    Fucoxanthin and lipid metabolism - https://pubmed.ncbi.nlm.nih.gov/26141943/
+
+                    Fucoxanthin: A Promising Medicinal and Nutritional Ingredient -
+                    https://pmc.ncbi.nlm.nih.gov/articles/PMC4461761/
+
+                    Ginsenoside Rb2 Alleviates Obesity by Activation of Brown Fat and Induction of Browning of W hite
+                    Fat - https://pmc.ncbi.nlm.nih.gov/articles/PMC6428988/
+
+                    What are the health benefits of ginseng? - https://www.medicalnewstoday.com/articles/262982
+
+                    The effects of ginger intake on weight loss and metabolic profiles among overweight and obese
+                    subjects - https://pubmed.ncbi.nlm.nih.gov/29393665/
+
+                    The Amazing and Mighty Ginger - https://www.ncbi.nlm.nih.gov/books/NBK92775/
+
+                    Cinnamon induces browning in subcutaneous adipocytes -
+                    https://pmc.ncbi.nlm.nih.gov/articles/PMC5446408/
+
+                    hat's to know about cinnamon powder - https://www.medicalnewstoday.com/articles/318382 2
+
+                    Curcumin induces brown fat - like phenotype in 3T3 - L1 and primary white adipocytes -
+                    https://pubmed.ncbi.nlm.nih.gov/26456563/
+
+                    Health Benefits of Turmeric - https://www.we bmd.com/diet/ss/slideshow - turmeric
+
+                    Brown Adipose Tissue, Diet - Induced Thermogenesis, and Thermogenic Food Ingredients -
+                    https://www.frontiersin.org/journals/endocrinology/articles/10.3389/fendo.2020.00222/full
+
+                    Piperine and Its Role in Chronic Diseases - https://pubmed.ncbi.nlm.nih.gov/27671817/
+
+                    11 Health benefits of dandelion - https://www.medicalnewstoday.com/articles/324083
+
+                    The benefits of milk thistle - https://www.medicalnewstoday.com/articles/320362 --></ol>
+</div>
+</div>
+</div>
+<script src="https://aquaburn.org/js/jquery.js"></script>
+<script src="https://aquaburn.org/js/bootstrap.js"></script>
+<script src="https://aquaburn.org/home/js/accordian.js"></script>
+<script type="text/javascript">
+        $(".accordion-trigger").QuickAccord();
+    </script>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@100;200;300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+
+<style>
+  .foot-sec {
+    background: #000;
+    color: #fff;
+    text-align: center;
+    padding: 30px 0 30px;
+}
+.foot-list {
+    padding-left: 0;
+    margin-bottom: 20px;
+}
+  
+.foot-list li {
+    display: inline;
+    padding-left: 0;
+    list-style-type: none;
+}
+  
+.foot-list li a {
+    color: #fff !important;
+    padding: 0px 5px;
+    font-size: 16px;
+    text-decoration: none;
+    font-family: 'Montserrat', sans-serif;
+}
+  
+.foot-sec p {
+    color: #fff;
+    font-size: 15px;
+    line-height: 150%;
+    font-family: 'Montserrat', sans-serif;
+} 
+  
+.foot-wrapper {
+    margin: 0 22%;
+}
+  
+.foot-wrapper p {
+    font-size: 11px !important;
+    color: #fff !important;
+    margin-top: 2%;
+    line-height: 150%;
+   font-family: 'Montserrat', sans-serif;
+}
+.p-link {
+    margin-top: 10px !important;
+}
+  
+.link-here {
+    color: #fff;
+    font-weight: bold;
+    font-family: 'Montserrat', sans-serif;
+}
+.link-here:hover {
+    color: #fff;
+    font-weight: bold;
+    text-decoration: underline;
+}  
+  
+@media only screen and (max-width: 480px){
+.foot-list {
+    font-size: 20px !important;
+}
+.foot-sec p {
+    font-size: 16px !important;
+} 
+.foot-wrapper {
+    margin: 0 5%;
+}  
+   
+}  
+</style>
+
+
+
+
+<footer class="foot-sec">
+<ul class="foot-list">
+<li><a href="#" target="_blank" rel="noopener">Privacy</a>|</li>
+<li><a href="#" target="_blank" rel="noopener">Terms and Conditions</a>|</li>
+<li><a href="#" target="_blank" rel="noopener">Disclaimer</a>|</li>
+<li><a href="#" target="_blank" rel="noopener">References</a>|</li>
+<li><a href="#" target="_blank" rel="noopener">Returns</a>|</li>
+<li><a href="#" target="_blank" rel="noopener">Refunds</a>|</li>
+<li><a href="#" target="_blank" rel="noopener">Contact</a>|</li>  
+ <li><a href="#" target="_blank" rel="noopener">Shipping Policy</a></li>
+</ul>
+<p><span id="copy-writer">Copyright AquaBurn. All rights reserved.</span></p>
+<div class="foot-wrapper">
+<p>These statements have not been evaluated by the Food and Drug Administration. This product is not intended to diagnose, treat, cure or prevent any disease.</p>
+
+<p>The content of this site is for informational purposes only, and is not intended to replace professional medical advice, diagnosis or treatment. Always seek the advice of your doctor or other qualified health care professional about a medical condition, a suspected medical condition, and before starting a diet, exercise, or supplementation program or take or stop a medication.</p>
+
+<p>The use of any information provided by this site and others appearing on the site is solely at your own risk. The site and its contents are provided "as is". ClickBank is the reseller of products on this site. CLICKBANK® is a registered trademark of Click Sales Inc., a Delaware corporation located at 1444 S. Entertainment Ave., Boise Boise, ID 83709, USA and used with permission. The role of ClickBank as a retailer does not constitute an endorsement, endorsement or review of such products or any claim, statement or opinion used in the promotion of such products.</p>
+  
+<p>For Product Support, please contact the seller <a href="#" class="link-here">HERE.</a></p>
+<p class="p-link">For Order Support, please contact ClickBank <a href="#" target="_blank" class="link-here" rel="noopener">HERE.</a></p>
+</div>
+</footer>
+
+<script data-cfasync="false" src="https://aquaburn.org/cdn-cgi/scripts/5c5dd728/cloudflare-static/email-decode.min.js"></script><script src="https://aquaburn.org/js/jquery.js"></script> 
+<script src="https://aquaburn.org/js/bootstrap.js"></script> <!-- Plugin JavaScript --><!-- ClickBank Trust Badge -->
+<script src='//cbtb.clickbank.net/?vendor='></script>
+
+
+<script defer async>
+      document.addEventListener("DOMContentLoaded", function() {
+
+        const augmentedPaymentLinks = [["pay.clickbank.net",{"user_id":"__user_id","page_id":"__page_id","page_version":"__page_version","hostname":"__hostname"}]]
+          .sort(function(a,b) { return b[0].length - a[0].length })
+          .map(function(entry) {
+            return [
+              new RegExp("^https?://(.+\\.)?" + entry[0], "i"),
+              entry[1],
+              Object.keys(entry[1]).reduce(function(map,key) {
+                map[key] = new RegExp("[?|&]" + entry[1][key] + "=", "i")
+                return map
+              }, {})
+            ]
+          })
+
+        for (let el of document.getElementsByTagName("A")) {
+          const href = el.getAttribute("href")
+          if (!href || href === "#") {
+            continue
+          }
+          for (let entry of augmentedPaymentLinks) {
+            if (!entry[0].test(href)) {
+              continue
+            }
+            const params = []
+            if (entry[1].user_id && !entry[2].user_id.test(href)) {
+              const user_id = __app.cookies.user_id || ""
+              params.push(entry[1].user_id + "=" + encodeURIComponent(user_id))
+            }
+            if (entry[1].page_id && !entry[2].page_id.test(href)) {
+              params.push(entry[1].page_id + "=3")
+            }
+            if (entry[1].page_version && !entry[2].page_version.test(href)) {
+              params.push(entry[1].page_version + "=a")
+            }
+            if (entry[1].hostname && !entry[2].hostname.test(href)) {
+              params.push(entry[1].hostname + "=aquaburn.org")
+            }
+            if (!params.length) {
+              continue
+            }
+            const glue = href.includes("?")
+              ? "&"
+              : "?"
+            el.setAttribute("href", href + glue + params.join("&"))
+          }
+        }
+      })
+    </script><!-- ClickBank Trust Badge -->
+<script src='//cbtb.clickbank.net/?vendor=aqburn'></script>
+<script defer src="https://static.cloudflareinsights.com/beacon.min.js/vcd15cbe7772f49c399c6a5babf22c1241717689176015" integrity="sha512-ZpsOmlRQV6y907TI0dKBHq9Md29nnaEIPlkf84rnaERnq6zvWvPUqr2ft8M1aS28oN72PdrCzSjY4U6VaAw1EQ==" data-cf-beacon='{"version":"2024.11.0","token":"d4d41c54b4f54615bad51451d47b61a9","r":1,"server_timing":{"name":{"cfCacheStatus":true,"cfEdge":true,"cfExtPri":true,"cfL4":true,"cfOrigin":true,"cfSpeedBrain":true},"location_startswith":null}}' crossorigin="anonymous"></script>
+</body>
+</html>
